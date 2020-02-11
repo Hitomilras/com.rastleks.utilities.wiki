@@ -1,6 +1,6 @@
 **Code example:**
 
-`
+```
 using UnityEngine;
 using System.Diagnostics;
 
@@ -40,4 +40,4 @@ public class PoolExample : MonoBehaviour
         UnityEngine.Debug.Log("Time for getting and releasing " + performanceTestSize + " empty GameObjects: " + stopwatch.ElapsedMilliseconds);
     }
 }
-`
+```
