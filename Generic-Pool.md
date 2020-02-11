@@ -1,6 +1,6 @@
 **Code example:**
 
-`
+``
 using UnityEngine;
 using System.Diagnostics;
 
@@ -41,4 +41,4 @@ public class PoolExample : MonoBehaviour
     }
 
 }
-`
+``
