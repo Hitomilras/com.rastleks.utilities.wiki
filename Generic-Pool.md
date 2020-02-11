@@ -1,6 +1,6 @@
 **Code example:**
 
-```
+```C#
 using UnityEngine;
 using System.Diagnostics;
 
